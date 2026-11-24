@@ -1,5 +1,13 @@
 # PUPPET-MOCK
 
+> [!IMPORTANT]
+> **This repository has moved.** `wechaty-puppet-mock` is now developed in the Wechaty monorepo at
+> [`packages/wechaty-puppet-mock`](https://github.com/wechaty/wechaty/tree/main/packages/wechaty-puppet-mock),
+> with its full history ([wechaty/wechaty#3054](https://github.com/wechaty/wechaty/issues/3054)).
+> Version 2.0 (`npm install wechaty-puppet-mock@next`) is published from there.
+> Please open issues and pull requests in [wechaty/wechaty](https://github.com/wechaty/wechaty).
+> This repository is archived and read-only.
+
 [![NPM Version](https://badge.fury.io/js/wechaty-puppet-mock.svg)](https://badge.fury.io/js/wechaty-puppet-mock)
 [![npm (tag)](https://img.shields.io/npm/v/wechaty-puppet-mock/next.svg)](https://www.npmjs.com/package/wechaty-puppet-mock?activeTab=versions)
 [![NPM](https://github.com/wechaty/wechaty-puppet-mock/workflows/NPM/badge.svg)](https://github.com/wechaty/wechaty-puppet-mock/actions?query=workflow%3ANPM)
